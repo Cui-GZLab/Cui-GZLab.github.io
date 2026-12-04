@@ -24,7 +24,7 @@ permalink: /publications/
 
 ### (Co-) First author/corresponding author
 
-1. Jian Xu, Junhao Chen, Lanshu Gao, Minhan Wang, Guangdun Peng<sup>+</sup>,, __Guizhong Cui__<sup>+</sup>, [Molecular architecture and cellularinteraction during decidualization](https://doi.org/10.1186/s13619-026-00308-7).__Cell Regeneration__,2026 Dec 1;15(1):36. 
+1. Jian Xu, Junhao Chen, Lanshu Gao, Minhan Wang, Guangdun Peng<sup>+</sup>, __Guizhong Cui__<sup>+</sup>, [Molecular architecture and cellularinteraction during decidualization](https://doi.org/10.1186/s13619-026-00308-7).__Cell Regeneration__,2026 Dec 1;15(1):36. 
 2. Xiaogao Meng<sup>#</sup>, Wenjia Li<sup>#</sup>, Jian Xu, Yao Yao, An Gong, Yumeng Yang , Fangfang Qu, Chenkai Guo, Hui Zheng, __Guizhong Cui<sup>+</sup>__, Shengbao Suo<sup>+</sup>, Guangdun Peng<sup>+</sup>.[ Spatiotemporal transcriptome atlas of developing mouse lung](https://doi.org/10.1016/j.scib.2025.03.012). ___Science Bulletin,___,2025, 70(10): 1641-58.
 3. Jiaxin Yang, Wenjing Sun, __Guizhong Cui<sup>+</sup>__. [Roles of the NR2F Family in the Development, Disease, and Cancer of the Lung]( https://doi.org/10.3390/jdb12030024). ___Journal of Developmental Biology___, 2024, 12(3): 24.
 4. Fangfang Qu<sup>#</sup>, Wenjia Li<sup>#</sup>, Jian Xu<sup>#</sup>, Ruifang Zhang, Jincan Ke, Xiaodie Ren, Xiaogao Meng, Lexin Qin, Jingna Zhang, Fangru Lu, Xin Zhou, Xi Luo, Zhen Zhang, Minhan Wang, Guangming Wu, Duanqing Pei, Jiekai Chen, __Guizhong Cui<sup>+</sup>__, Shengbao Suo<sup>+</sup>, Guangdun Peng<sup>+</sup>. [Three-dimensional molecular architecture of mouse organogenesis]( https://doi.org/10.1038/s41467-023-40155-7). ___Nature Communications___, 2023, 14(1): 4599.
