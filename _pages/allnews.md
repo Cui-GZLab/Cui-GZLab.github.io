@@ -8,12 +8,15 @@ permalink: /news
 
 # News
 **Dec  2026** 
+
 - 恭喜博士生徐剑一作、本科生陈钧豪共同一作综述文章“Molecular architecture and cellular interaction during decidualization”在***Cell regeneration***期刊发表
 
 **Nov  2026** 
+
 - 欢迎张丙奇博士（博士后）加入课题组
 
 **Sep  2026**
+
 - 团建
 
 <table>
@@ -24,10 +27,12 @@ permalink: /news
 </table>
 
 **Jul  2026** 
-- 欢迎程悦博士加入课题组
+
+- 欢迎程悦博士、易蓉博士、林薇硕士加入课题组
 
 **Feb 2026** 
 
+- 欢迎黄依莎研究实习员加入课题组
 - 团建
 
 <table>
@@ -37,20 +42,16 @@ permalink: /news
    </tr>
 </table>
 
-- 欢迎黄依莎研究实习员加入课题组
-
 **Jul 2025** 
 
+- 欢迎朱文熙研究实习员加入课题组
 - 团建
+
 <table>
     <tr>
         <td><img src="../images/newspic/20250715团建.jpg" alt="图片1" style="width: 35%;"></td>
    </tr>
 </table>
-
-
-
-- 欢迎朱文熙研究实习员加入课题组
 
 **Mar 2025** 
 
