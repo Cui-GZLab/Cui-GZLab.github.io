@@ -21,7 +21,7 @@ permalink: /news
 
 <table>
     <tr>
-         <td><center><img src="../images/newspic/20260919溯溪团建1.jpg" alt="图片1" style="width: 75%;"></center></td>
+         <td><center><img src="../images/newspic/20260919溯溪团建1.jpg" alt="图片1" style="width: 80%;"></center></td>
         <td><center><img src="../images/newspic/20260919溯溪团建2.jpg" alt="图片2" style="width: 75%;"></center></td>
    </tr>
 </table>
@@ -44,12 +44,11 @@ permalink: /news
 
 **Jul 2025** 
 
-- 欢迎朱文熙研究实习员加入课题组
 - 团建
 
 <table>
     <tr>
-        <td><img src="../images/newspic/20250715团建.jpg" alt="图片1" style="width: 35%;"></td>
+        <td><center><img src="../images/newspic/20250715团建.jpg" alt="图片1" style="width: 35%;"></td>
    </tr>
 </table>
 
