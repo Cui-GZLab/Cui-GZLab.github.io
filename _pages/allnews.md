@@ -18,7 +18,7 @@ permalink: /news
 
 <table>
     <tr>
-         <td><center><img src="../images/newspic/20260919溯溪团建1.jpg" alt="图片1" style="width: 80%;"></center></td>
+         <td><center><img src="../images/newspic/20260919溯溪团建1.jpg" alt="图片1" style="width: 70%;"></center></td>
         <td><center><img src="../images/newspic/20260919溯溪团建2.jpg" alt="图片2" style="width: 75%;"></center></td>
    </tr>
 </table>
