@@ -48,7 +48,7 @@ permalink: /news
 
 <table>
     <tr>
-        <td><center><img src="../images/newspic/20250715团建.jpg" alt="图片1" style="width: 35%;"></td>
+        <td><center><img src="../images/newspic/20250715团建.jpg" alt="图片1" style="width: 35%;"></center></td>
    </tr>
 </table>
 
