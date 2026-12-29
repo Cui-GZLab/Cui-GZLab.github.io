@@ -8,7 +8,7 @@ permalink: /news
 
 # News
 **Dec  2026** 
-- 恭喜博士生徐剑、本科生陈钧豪一作综述文章“Molecular architecture and cellular interaction during decidualization”在***Cell regeneration***期刊发表
+- 恭喜博士生徐剑一作、本科生陈钧豪共同一作综述文章“Molecular architecture and cellular interaction during decidualization”在***Cell regeneration***期刊发表
 
 **Nov  2026** 
 - 欢迎张丙奇博士（博士后）加入课题组
@@ -18,8 +18,8 @@ permalink: /news
 
 <table>
     <tr>
-         <td><center><img src="../images/newspic/20260919溯溪团建1.jpg" alt="图片1" style="width: 90%;"></center></td>
-        <td><center><img src="../images/newspic/20260919溯溪团建2.jpg" alt="图片2" style="width: 90%;"></center></td>
+         <td><center><img src="../images/newspic/20260919溯溪团建1.jpg" alt="图片1" style="width: 100%;"></center></td>
+        <td><center><img src="../images/newspic/20260919溯溪团建2.jpg" alt="图片2" style="width: 80%;"></center></td>
    </tr>
 </table>
 
